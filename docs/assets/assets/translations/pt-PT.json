@@ -239,5 +239,18 @@
   "ia_erro_json_invalido": "Não foi possível ler o JSON. Garante que copiaste a resposta completa da IA.",
 
   "disclaimer_texto_curto": "Aviso Legal: Simulação com fins exclusivamente informativos e educacionais. Não substitui parecer contabilístico, fiscal ou financeiro profissional.",
-  "disclaimer_texto_completo": "Isenção de Responsabilidade: Os cálculos e projeções apresentados têm caráter meramente informativo e de apoio à decisão, dependendo exclusivamente das premissas inseridas pelo utilizador. Não constituem consultoria financeira, contabilística ou jurídica."
+  "disclaimer_texto_completo": "Isenção de Responsabilidade: Os cálculos e projeções apresentados têm caráter meramente informativo e de apoio à decisão, dependendo exclusivamente das premissas inseridas pelo utilizador. Não constituem consultoria financeira, contabilística ou jurídica.",
+
+  "kpi_roi": "ROI Anual (Rentabilidade)",
+  "btn_comparar_estudos": "Comparar 2 Estudos",
+  "btn_abrir_ficheiro": "Abrir Ficheiro Guardado (.json)",
+  "label_capital_disponivel": "Meu Capital Disponível",
+  "btn_financiar_diferenca": "Financiar Diferença",
+  "label_imposto_lucro": "IRC / IRPJ sobre Lucro (%)",
+  "dialog_editar_item": "Editar Item",
+  "dica_toque_editar": "Toque para editar",
+  "ia_modo_api_titulo": "2. Pesquisa Direta via API (Automático)",
+  "ia_btn_gerar_agora": "Gerar Estudo com IA Agora",
+  "ia_modo_manual_titulo": "Alternativa Gratuita: Copiar Prompt / Colar JSON"
+
 }
