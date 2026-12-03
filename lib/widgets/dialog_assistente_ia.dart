@@ -269,7 +269,7 @@ class _DialogAssistenteIaState extends State<DialogAssistenteIa> {
                   decoration: InputDecoration(
                     labelText: _provedor == ProvedorIa.gemini
                         ? 'Gemini API Key (AI Studio)'
-                        : 'OpenAI API Key (sk-...)',
+                        : 'Groq API Key (gsk_...)',
                     isDense: true,
                     suffixIcon: IconButton(
                       icon: Icon(_ocultarChave ? Icons.visibility : Icons.visibility_off, size: 18),

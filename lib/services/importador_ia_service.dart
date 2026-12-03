@@ -5,13 +5,13 @@ import '../models/estudo_viabilidade.dart';
 
 enum ProvedorIa {
   gemini,
-  openai,
+  groq,
 }
 
 class ImportadorIaService {
   static const String _prefProvedor = 'viabiliza_ia_provedor';
   static const String _prefKeyGemini = 'viabiliza_ia_key_gemini';
-  static const String _prefKeyOpenai = 'viabiliza_ia_key_openai';
+  static const String _prefKeyGroq = 'viabiliza_ia_key_groq';
 
   /// Guarda a escolha de provedor e a respetiva API Key localmente
   static Future<void> salvarConfiguracao({
@@ -24,7 +24,7 @@ class ImportadorIaService {
       if (provedor == ProvedorIa.gemini) {
         await prefs.setString(_prefKeyGemini, apiKey.trim());
       } else {
-        await prefs.setString(_prefKeyOpenai, apiKey.trim());
+        await prefs.setString(_prefKeyGroq, apiKey.trim());
       }
     }
   }
@@ -39,11 +39,11 @@ class ImportadorIaService {
     );
     final key = provedor == ProvedorIa.gemini
         ? (prefs.getString(_prefKeyGemini) ?? '')
-        : (prefs.getString(_prefKeyOpenai) ?? '');
+        : (prefs.getString(_prefKeyGroq) ?? '');
     return (provedor, key);
   }
 
-  /// Faz a pesquisa diretamente na API escolhida e devolve o EstudoViabilidade pronto
+  /// Faz a pesquisa diretamente na API escolhida (Gemini 3.5 ou Groq) e devolve o estudo
   static Future<EstudoViabilidade> gerarEstudoViaApi({
     required ProvedorIa provedor,
     required String apiKey,
@@ -65,8 +65,8 @@ class ImportadorIaService {
     String textoResposta;
 
     if (provedor == ProvedorIa.gemini) {
-      final hostGemini = 'generativelanguage.googleapis.com';
-      final caminhoGemini = '/v1beta/models/gemini-2.5-flash:generateContent';
+      final hostGemini = '://googleapis.com';
+      final caminhoGemini = '/v1beta/models/gemini-3.5-flash-lite:generateContent';
       final url = Uri.https(hostGemini, caminhoGemini, {'key': chaveLimpa});
 
       final response = await http.post(
@@ -82,7 +82,6 @@ class ImportadorIaService {
           ],
           'generationConfig': {
             'responseMimeType': 'application/json',
-            'temperature': 0.3,
           },
         }),
       );
@@ -96,9 +95,11 @@ class ImportadorIaService {
       final data = json.decode(response.body);
       textoResposta = data['candidates'][0]['content']['parts'][0]['text'];
     } else {
-      final hostOpenAi = 'api.openai.com';
-      final caminhoOpenAi = '/v1/chat/completions';
-      final url = Uri.https(hostOpenAi, caminhoOpenAi);
+      // Groq (Plano gratuito sem cartão, compatível com formato OpenAI)
+      final hostGroq = '://groq.com';
+      final caminhoGroq = '/openai/v1/chat/completions';
+      final url = Uri.https(hostGroq, caminhoGroq);
+
       final response = await http.post(
         url,
         headers: {
@@ -106,7 +107,7 @@ class ImportadorIaService {
           'Authorization': 'Bearer $chaveLimpa',
         },
         body: json.encode({
-          'model': 'gpt-4o-mini',
+          'model': 'llama-3.3-70b-versatile',
           'response_format': {'type': 'json_object'},
           'temperature': 0.3,
           'messages': [
@@ -118,7 +119,7 @@ class ImportadorIaService {
       if (response.statusCode != 200) {
         final erroJson = json.decode(response.body);
         final msg = erroJson['error']?['message'] ?? 'Erro HTTP ${response.statusCode}';
-        throw Exception('OpenAI: $msg');
+        throw Exception('Groq: $msg');
       }
 
       final data = json.decode(response.body);
