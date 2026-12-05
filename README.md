@@ -2,7 +2,8 @@
 
 ### Simulador e Gerador de Estudos de Viabilidade Económica e Financeira
 
-[\!\[Flutter\](https://img.shields.io/badge/Flutter-Web-blue?logo=flutter)](<https://flutter.dev/>) [\!\[Dart\](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart)](<https://dart.dev/>) \!\[License: MIT\](https://img.shields.io/badge/License-MIT-green.svg) \!\[Web App\](https://img.shields.io/badge/Demo-Online-success) \!\[Open Source\](https://img.shields.io/badge/Open%20Source-Yes-brightgreen)
+[![Flutter](https://img.shields.io/badge/Flutter-Web-blue?logo=flutter)](https://flutter.dev) [![Dart](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart)](https://dart.dev) ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg) [![Web App](https://img.shields.io/badge/Demo-Online-success)](https://github.io) ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen)
+
 
 **Transforme ideias de negócio em projetos estruturados, quantificados e analisados financeiramente.**
 
@@ -12,13 +13,14 @@ A ferramenta permite construir cenários de investimento, projetar receitas e de
 
 Foi concebida para empreendedores, investidores, consultores, estudantes, gestores, técnicos de planeamento e todos os que necessitam de avaliar a viabilidade económica de um projeto.
 
-\<details\> \<summary\>\<strong\>🌐 Aceder à aplicação\</strong\>\</summary\>
+<details>
+<summary><strong>🌐 Aceder à aplicação</strong></summary>
 
-**ABRIR VIABILIZA — ONLINE**
+**[ABRIR VIABILIZA — ONLINE](https://mlopes75.github.io/viabiliza/)**
 
 Aplicação web disponível através do GitHub Pages.
 
-\</details\>
+</details>
 
 ---
 
@@ -52,138 +54,7 @@ Templates preparados para quatro setores:
 
 Os modelos permitem adaptar os parâmetros às características de cada atividade.
 
-### 2.2. Motor de Cálculo Financeiro
 
-O Viabiliza integra um conjunto de indicadores utilizados na avaliação de projetos de investimento.
-
-| Indicador | Descrição |
-| --- | --- |
-| VPL / VAL | Valor Presente Líquido / Valor Atual Líquido |
-| TIR | Taxa Interna de Rentabilidade |
-| ROI | Retorno sobre o Investimento |
-| Payback Simples | Prazo de recuperação do investimento sem desconto |
-| Payback Descontado | Prazo de recuperação considerando o valor temporal do dinheiro |
-| EBITDA | Resultado antes de juros, impostos, depreciações e amortizações |
-| Ponto de Equilíbrio Contábil | Volume necessário para cobrir os custos contabilísticos considerados |
-| Ponto de Equilíbrio Financeiro | Volume necessário para cobrir os desembolsos financeiros considerados |
-| Ponto de Equilíbrio Económico | Volume necessário para cobrir custos e retorno económico pretendido |
-| Markup | Formação do preço de venda |
-| NCG | Necessidade de Capital de Giro |
-| CAC | Custo de Aquisição de Clientes |
-| LTV | Valor do Ciclo de Vida do Cliente |
-
-Os indicadores são calculados a partir dos dados e das premissas introduzidas pelo utilizador.
-
-### 2.3. Projeções Financeiras
-
-A aplicação permite estruturar:
-
-- Investimento inicial.
-- Receitas previstas.
-- Custos fixos e variáveis.
-- Despesas operacionais.
-- Margens de contribuição.
-- Fluxos de caixa projetados.
-- Necessidades de capital de giro.
-- Capital próprio disponível.
-- Défice ou reserva de capital.
-- Impostos sobre os resultados.
-- Necessidades de financiamento.
-
-### 2.4. Financiamento e Amortização
-
-Inclui funcionalidades para simular operações de financiamento:
-
-- Capital financiado.
-- Taxas de juro.
-- Prazo de financiamento.
-- Períodos de carência, quando aplicáveis.
-- Prestação periódica.
-- Amortização do capital.
-- Juros.
-- Saldo devedor.
-
-A amortização utiliza a **Tabela Price**, permitindo visualizar a evolução das prestações e do saldo da dívida.
-
-### 2.5. Mix Multiproduto e Multisserviço
-
-Permite trabalhar com diferentes produtos ou serviços num mesmo projeto.
-
-Possibilita analisar:
-
-- Composição do portefólio.
-- Ponderação das vendas.
-- Preços individuais.
-- Custos associados.
-- Margens de contribuição.
-- Impacto do mix na rentabilidade global.
-
-### 2.6. Comparador de Estudos — Cenário A vs. Cenário B
-
-Uma funcionalidade destinada à análise de alternativas de investimento.
-
-Permite comparar dois estudos ou duas escalas de operação, apresentando:
-
-- Investimento inicial.
-- Receitas.
-- Custos.
-- Resultados operacionais.
-- Indicadores financeiros.
-- Fluxos de caixa acumulados.
-- Diferenças entre cenários.
-
-Inclui representação gráfica sobreposta dos fluxos de caixa acumulados e tabela comparativa.
-
-### 2.7. Análise de Sensibilidade
-
-Permite estudar diferentes condições de desempenho de um projeto através de três cenários:
-
-| Cenário | Objetivo |
-| --- | --- |
-| Pessimista | Avaliar condições desfavoráveis |
-| Realista | Representar as premissas consideradas mais prováveis |
-| Otimista | Avaliar condições favoráveis |
-
-Esta funcionalidade ajuda a compreender como alterações nas premissas podem afetar os resultados económicos e financeiros.
-
-### 2.8. Assistente de Pesquisa com Inteligência Artificial
-
-O Viabiliza disponibiliza duas modalidades de apoio à construção de estudos.
-
-**Modo automático**
-
-Integração opcional com APIs de:
-
-- Google Gemini.
-- OpenAI GPT.
-
-O utilizador pode configurar a sua própria chave de API localmente, quando suportado pela aplicação.
-
-**Modo manual gratuito**
-
-Permite:
-
-1. Copiar um guião estruturado.
-2. Utilizar o guião num assistente de IA à escolha.
-3. Solicitar a elaboração de um estudo.
-4. Copiar o resultado em JSON.
-5. Importar os dados para o Viabiliza.
-
-A utilização da IA constitui um apoio à pesquisa e à estruturação de premissas, não substituindo a validação dos dados.
-
-### 2.9. Exportação e Importação JSON
-
-Cada estudo pode ser guardado num ficheiro `.json`.
-
-Funcionalidades:
-
-- Exportação de estudos.
-- Importação de estudos existentes.
-- Criação de cópias de segurança.
-- Transferência de estudos entre dispositivos.
-- Continuação de trabalhos anteriormente realizados.
-
-O formato JSON facilita a portabilidade dos dados.
 
 ### 2.10. Relatórios PDF
 
@@ -197,6 +68,8 @@ Inclui:
 - Projeções económicas.
 - Análise de cenários.
 - Recomendações estratégicas.
+- Posicionamento de mercado e análise da concorrência.
+
 
 Os relatórios podem ser utilizados como apoio à apresentação de projetos a parceiros, investidores e instituições financeiras.
 
@@ -262,6 +135,15 @@ Inclui explicações sobre:
 - Indicadores financeiros.
 - Interpretação de resultados.
 - Análise de riscos.
+
+### 2.13. Análise de Mercado e Concorrência
+
+Permite mapear o posicionamento estratégico e comparar preços com o mercado local:
+
+- Proposta de valor única e diferenciação comercial.
+- Registo de concorrentes diretos e nível de ameaça.
+- Comparação automática entre o preço do projeto e a média praticada pela concorrência.
+- Matriz de pontos fortes, pontos fracos e diferenciais competitivos integrada no relatório PDF.
 
 ---
 
@@ -567,6 +449,7 @@ It provides entrepreneurs, consultants, investors, students and business manager
 - **Internationalization:** Portuguese (Portugal and Brazil), English and Spanish.
 - **Multiple currencies:** Euro, Brazilian Real, Angolan Kwanza, Mozambican Metical, Dollar/Peso and Pound Sterling.
 - **Educational guidance:** Contextual explanations and practical financial guidance.
+- **Market & competitor analysis:** Value proposition, competitor pricing benchmark, threat levels, and competitive matrix in PDF reports.
 
 
 ### Multilingual & Multi-Currency Support
@@ -718,6 +601,7 @@ Ofrece un entorno integrado para realizar proyecciones financieras, evaluar inve
 - **Multilingüe:** Portugués de Portugal, Portugués de Brasil, Inglés y Español.
 - **Multimoneda:** Euro, Real brasileño, Kwanza, Metical, Dólar/Peso y Libra.
 - **Guía didáctica:** Explicaciones contextuales e interpretación de indicadores.
+- **Análisis de mercado y competencia:** Propuesta de valor, comparativa automática de precios frente a competidores y matriz competitiva en PDF.
 
 ### Multilingüismo y Multimoneda
 
@@ -842,5 +726,5 @@ Antes de tomar decisiones de inversión o financiación, se recomienda validar l
 
 ---
 
-\<p align="center"\> \<strong\>VIABILIZA\</strong\>\<br\> Estudos de Viabilidade Económica e Financeira\<br\> \<a href="https://mlopes75.github.io/viabiliza/"\> Aceder à Aplicação\</a\> \</p\>
+\<p align="center"\> \<strong\>VIABILIZA\</strong\>\<br\> Estudos de Viabilidade Económica e Financeira\<br\> \<a href="https://mlopes75.github.io/viabiliza/ "\> Aceder à Aplicação\</a\> \</p\>
 
