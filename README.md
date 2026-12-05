@@ -2,7 +2,7 @@
 
 ### Simulador e Gerador de Estudos de Viabilidade Económica e Financeira
 
-[\!\[Flutter\](https://img.shields.io/badge/Flutter-Web-blue?logo=flutter)](<https://flutter.dev/>) [\!\[Dart\](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart)](<https://dart.dev/>) \!\[License: MIT\](https://img.shields.io/badge/License-MIT-green.svg) \!\[Web App\](https://img.shields.io/badge/Demo-Online-success) \!\[Open Source\](https://img.shields.io/badge/Open%20Source-Yes-brightgreen)
+[![Flutter](https://img.shields.io/badge/Flutter-Web-blue?logo=flutter)](https://flutter.dev) [![Dart](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart)](https://dart.dev) ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg) [![Web App](https://img.shields.io/badge/Demo-Online-success)](https://github.io) ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen)
 
 **Transforme ideias de negócio em projetos estruturados, quantificados e analisados financeiramente.**
 
@@ -14,11 +14,14 @@ Foi concebida para empreendedores, investidores, consultores, estudantes, gestor
 
 \<details\> \<summary\>\<strong\>🌐 Aceder à aplicação\</strong\>\</summary\>
 
-**ABRIR VIABILIZA — ONLINE**
+<details>
+<summary><strong>🌐 Aceder à aplicação</strong></summary>
+
+**[ABRIR VIABILIZA — ONLINE](https://mlopes75.github.io/viabiliza/)**
 
 Aplicação web disponível através do GitHub Pages.
 
-\</details\>
+</details>
 
 ---
 
