@@ -376,15 +376,14 @@ https://github.com/mlopes75/viabiliza
 
 ---
 
-## 12\. Licença
 
-Este projeto é distribuído sob a licença **MIT**.
+## 12\. 📄 Licença
 
-A licença permite utilizar, copiar, modificar, distribuir e integrar o software noutros projetos, respeitando as condições previstas no ficheiro `LICENSE`.
+Copyright (C) 2026 **Marcos Lopes** (`mlopes75`)
 
-Consulte:
+Este projeto está licenciado sob a **GNU Affero General Public License v3.0 (AGPL-3.0)** — consulta o ficheiro [LICENSE](LICENSE) para mais detalhes.
 
-LICENSE
+> **Resumo da AGPL-3.0:** És livre de usar, estudar, partilhar e modificar este software. Contudo, se distribuíres versões modificadas ou disponibilizares este software através de uma rede/servidor web para outros utilizadores, **és obrigado a disponibilizar o código-fonte completo sob a mesma licença AGPL-3.0**.
 
 ---
 
@@ -562,7 +561,7 @@ Please use GitHub Forks and Pull Requests.
 
 ### License
 
-Released under the MIT License. See the LICENSE file.
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** License. See the [LICENSE](LICENSE) file for details.
 
 ### Disclaimer
 
@@ -712,8 +711,7 @@ Se aceptan mejoras de funcionalidades, correcciones de errores, nuevos indicador
 
 ### Licencia
 
-Distribuido bajo la licencia MIT. Consulte el archivo LICENSE.
-
+Distribuido bajo la licencia **GNU Affero General Public License v3.0 (AGPL-3.0)** License. Consulte el archivo [LICENSE](LICENSE).
 ### Aviso Legal
 
 Las proyecciones, indicadores financieros y los informes generados tienen carácter exclusivamente informativo, educativo y de simulación.
